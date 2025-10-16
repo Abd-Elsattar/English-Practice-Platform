@@ -1,0 +1,80 @@
+body {
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #f8f9fa, #e3f2fd);
+    color: #333;
+    min-height: 100vh;
+}
+
+/* Navbar */
+.navbar {
+    background: linear-gradient(90deg, #0072ff, #00c6ff);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+    font-weight: 700;
+    color: #fff !important;
+    letter-spacing: 1px;
+}
+
+.nav-link {
+    color: #fff !important;
+    font-weight: 500;
+    margin-right: 10px;
+}
+
+.nav-link:hover {
+    opacity: 0.8;
+}
+
+/* Word Cards */
+.word-card {
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.word-card:hover {
+    transform: translateY(-5px);
+}
+
+.word-title {
+    font-weight: 600;
+    font-size: 1.3rem;
+    color: #0072ff;
+}
+
+.btn-custom {
+    background: linear-gradient(90deg, #0072ff, #00c6ff);
+    color: #fff;
+    border: none;
+    border-radius: 30px;
+    padding: 8px 18px;
+    transition: 0.3s;
+}
+
+.btn-custom:hover {
+    transform: scale(1.05);
+}
+
+.rating {
+    color: #f5c518;
+    font-size: 1.2rem;
+}
+
+/* Section Titles */
+.section-title {
+    font-weight: 700;
+    margin-bottom: 40px;
+    color: #004aad;
+    text-align: center;
+}
+
+footer {
+    margin-top: 60px;
+    text-align: center;
+    padding: 15px;
+    color: #555;
+    font-size: 0.9rem;
+}
